@@ -9,17 +9,17 @@ INSERT INTO encouragements (category, milestone, message) VALUES
 ('Exercise', 'Flexibility15', 'Great stretch! Your body will thank you tomorrow'),
 ('Exercise', 'Balance10', 'Steady as you go! Balance training is underrated'),
 ('Exercise', '5Logs', 'Consistency is key. Keep showing up!'),
-('Exercise', '10Logs', 'Double digits! That’s commitment'),
-('Exercise', '20Logs', '20 workouts logged, you’re doing awesome'),
+('Exercise', '10Logs', 'Double digits! That''s commitment'),
+('Exercise', '20Logs', '20 workouts logged, you''re doing awesome'),
 -- Food
 ('Food', '3Meals', 'Balanced and fueled! You took great care of yourself today.'),
-('Food', '5Logs', 'That’s a week of food awareness!'),
-('Food', '10Logs', 'Nice! You’re really building healthy habits.'),
+('Food', '5Logs', 'That''s a week of food awareness!'),
+('Food', '10Logs', 'Nice! You''re really building healthy habits.'),
 ('Food', '20Logs', '20 logs—your future self is proud'),
 -- Sleep
 ('Sleep', 'FirstLog', 'Sweet dreams tracked'),
-('Sleep', 'FullNight', 'Perfect night’s rest'),
+('Sleep', 'FullNight', 'Perfect night''s rest'),
 ('Sleep', 'Nap', 'Great recharge'),
-('Sleep', '5Logs', 'You’re noticing your patterns—awesome work'),
-('Sleep', '10Logs', 'That’s real consistency! Your body loves it.'),
-('Sleep', '20Logs', '20 nights tracked—you’re mastering your rest');
+('Sleep', '5Logs', 'You''re noticing your patterns—awesome work'),
+('Sleep', '10Logs', 'That''s real consistency! Your body loves it.'),
+('Sleep', '20Logs', '20 nights tracked—you''re mastering your rest');

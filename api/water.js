@@ -5,6 +5,7 @@ import {
   addWaterEntry,
   updateWaterEntry,
   deleteWaterEntry,
+  getWaterTotalToday,
 } from "../db/queries/water.js";
 
 import getUserFromToken from "../middleware/getUserFromToken.js";
@@ -74,6 +75,31 @@ router.delete("/:id", async (req, res) => {
 // Optional: test token route
 router.get("/test-token", requireUser, (req, res) => {
   res.json({ message: "Token works!", userId: req.user.id });
+});
+
+router.get("/today", async (req, res) => {
+  try {
+    const { rows } = await req.db.query(
+      `SELECT COALESCE(SUM(amount_oz), 0) AS total
+       FROM water_logs
+       WHERE user_id = $1 AND DATE(date) = CURRENT_DATE`,
+      [req.user.id]
+    );
+
+    res.json({ total: rows[0].total });
+  } catch (err) {
+    console.error("Error fetching today's water total:", err);
+    res.status(500).json({ error: "Internal server error" });
+  }
+});
+router.get("/today", async (req, res) => {
+  try {
+    const total = await getWaterTotalToday(req.user.id);
+    res.json({ total });
+  } catch (err) {
+    console.error("Error fetching today's water total:", err);
+    res.status(500).json({ error: "Internal server error" });
+  }
 });
 
 export default router;

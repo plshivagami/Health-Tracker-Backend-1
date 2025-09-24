@@ -22,16 +22,16 @@ export async function createHealthInfo(
 }
 
 // Get all health info records for a user
-export async function getHealthInfoByUserId(userId) {
-  const sql = `
-    SELECT *
-    FROM health_info
-    WHERE user_id = $1;
-  `;
-  const { rows } = await db.query(sql, [userId]);
+export const getHealthInfoByUserId = async (userId) => {
+  const { rows } = await db.query(
+    `SELECT hi.*, u.first_name, u.last_name
+     FROM health_info hi
+     JOIN users u ON hi.user_id = u.id
+     WHERE hi.user_id = $1`,
+    [userId]
+  );
   return rows;
-}
-
+};
 // Get a single health info record by its ID
 export async function getHealthInfoById(id) {
   const sql = `

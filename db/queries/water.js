@@ -64,3 +64,12 @@ export async function getWaterEntryById(id) {
   } = await db.query(sql, [id]);
   return entry;
 }
+export async function getWaterTotalToday(userId) {
+  const { rows } = await db.query(
+    `SELECT COALESCE(SUM(amount_oz), 0) AS total
+     FROM water_logs
+     WHERE user_id = $1 AND DATE(date) = CURRENT_DATE`,
+    [userId]
+  );
+  return rows[0].total;
+}

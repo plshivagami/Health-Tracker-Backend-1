@@ -1,0 +1,97 @@
+[
+  {
+    "food_item": "Egg",
+    "unit": "piece",
+    "calories": 70,
+    "protein": 6,
+    "carbs": 0,
+    "fat": 5,
+    "fiber": 0
+  },
+  {
+    "food_item": "Rice",
+    "unit": "cup",
+    "calories": 200,
+    "protein": 4,
+    "carbs": 45,
+    "fat": 0.5,
+    "fiber": 1
+  },
+  {
+    "food_item": "Broccoli",
+    "unit": "cup",
+    "calories": 55,
+    "protein": 4,
+    "carbs": 11,
+    "fat": 0.5,
+    "fiber": 5
+  },
+  {
+    "food_item": "Chicken Breast",
+    "unit": "piece",
+    "calories": 165,
+    "protein": 31,
+    "carbs": 0,
+    "fat": 3.6,
+    "fiber": 0
+  },
+  {
+    "food_item": "Apple",
+    "unit": "piece",
+    "calories": 95,
+    "protein": 0.5,
+    "carbs": 25,
+    "fat": 0.3,
+    "fiber": 4
+  },
+  {
+    "food_item": "Banana",
+    "unit": "piece",
+    "calories": 105,
+    "protein": 1.3,
+    "carbs": 27,
+    "fat": 0.3,
+    "fiber": 3
+  },
+  {
+    "food_item": "Almonds",
+    "unit": "oz",
+    "calories": 164,
+    "protein": 6,
+    "carbs": 6,
+    "fat": 14,
+    "fiber": 3.5
+  },
+  {
+    "date": "2025-09-22",
+    "food_item": "Chicken Wrap",
+    "quantity": 1,
+    "unit": "piece",
+    "calories": 450,
+    "protein": 32,
+    "carbs": 40,
+    "fat": 15
+  },
+  {
+    "date": "2025-09-22",
+    "food_item": "Greek Yogurt",
+    "quantity": 1,
+    "unit": "cup",
+    "calories": 120,
+    "protein": 10,
+    "carbs": 6,
+    "fat": 5,
+    "fiber": 0
+  },
+  {
+    "date": "2025-09-21",
+    "food_item": "Oatmeal with Berries",
+    "quantity": 1,
+    "unit": "cup",
+    "calories": 300,
+    "protein": 8,
+    "carbs": 55,
+    "fat": 6,
+    "fiber": 4
+  }
+]

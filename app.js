@@ -6,6 +6,8 @@ import healthInfoRouter from "./api/health_info.js";
 import sleepRouter from "./api/sleep.js";
 import healthTipsRouter from "./api/health_tips.js";
 import waterIntakeRouter from "./api/water.js";
+import foodLogsRouter from "./api/food_logs.js";
+import encouragementsRouter from "./api/encouragements.js";
 
 const app = express();
 
@@ -25,5 +27,7 @@ app.use("/api/health_info", healthInfoRouter);
 app.use("/api/sleep", sleepRouter);
 app.use("/api/health_tips", healthTipsRouter);
 app.use("/api/water", waterIntakeRouter);
+app.use("/api/food_logs", foodLogsRouter);
+app.use("/api/encouragements", encouragementsRouter);
 
 export default app;
